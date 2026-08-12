@@ -1,0 +1,101 @@
+What is a Program ?
+--->Program is the process of instructions given by the user or programmer to planning what to do and how to do....
+
+Example:
+user_en=2000
+bal_=10000
+result=bal_-user_en
+print(result)
+
+Procedural Language:
+--->An procedural language is organised mainly on functions
+
+Example:
+-->c
+
+--
+def cal_add(a,b):
+    return(a,b)
+a=7
+b=9
+any_=cal_add(a,b)
+print(any_)
+
+Object-Oriented programming:
+--->Object-Oriented Programming is Organised mainly on classes and object
+
+Example:
+-->Python
+
+--
+num=7
+print(type(num))
+
+What is Python ?
+-->Python is a high level language
+-------------------------------------------
+*Python takes care about memory allocation
+
+Example:
+
+num=9
+print(type(num))
+print(id(num))
+
+ 
+-->Interperter Language
+---------------------------------
+*Line by line Execution is followed by python that is reason we called it as Interperter language
+
+Example:
+
+num=9
+num_2=17
+Print(num)
+print(type(num))
+print(id(num))
+
+
+-->Dynamically Typed Language
+-----------------------------------
+*No need to mention the type of data passing to the variable
+
+Example:
+
+num=78
+any="Python"
+num2=(1,2)
+num3=[1,2]
+print(type(num))
+print(type(any))
+print(type(num2))
+print(type(num3))
+
+Why Python ?
+--->
+1.More library
+2.Cross Platform
+3.Open-source
+4.Simple syntax
+
+Applications
+--------------------------------
+-->Use in Data Science
+-->Web development
+-->Ai
+-->ML
+-->DL
+
+*It was started early in 1980's and released in the years 1991 by Guido van Rossum
+*And he pick the name from the Loved series in the years monty Python
+*The first version was released in the year 1991 which is Python 0.9.0 and now we are using 3.14
+
+
+ 
+
+
+
+ 
+
+
+
